@@ -1,0 +1,44 @@
+# --------------------
+# Node / JS general
+# --------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Env / secrets
+# --------------------
+.env
+.env.*
+!.env.example
+
+# --------------------
+# Vite / React build
+# --------------------
+dist/
+.vite/
+
+# --------------------
+# Logs
+# --------------------
+logs/
+*.log
+
+# --------------------
+# Editor / IDE
+# --------------------
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# --------------------
+# OS
+# --------------------
+Desktop.ini

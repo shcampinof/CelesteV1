@@ -1,0 +1,256 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f3f5f7;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+
+.header {
+  background-color: #0077a8;
+  color: white;
+  padding: 1.5rem 2rem;
+  text-align: center;
+}
+
+.header-title {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.header-subtitle {
+  margin: 0.25rem 0 0;
+  font-size: 1rem;
+}
+
+/* LAYOUT PRINCIPAL */
+
+.main-layout {
+  display: flex;
+  min-height: calc(100vh - 80px);
+}
+
+.sidebar {
+  width: 260px;
+  background-color: #f5f7fa;
+  padding: 1.5rem 0.75rem;
+  box-shadow: 2px 0 4px rgba(0,0,0,0.05);
+}
+
+.sidebar-button {
+  display: block;
+  width: 100%;
+  padding: 0.9rem 1rem;
+  margin-bottom: 0.75rem;
+  border: none;
+  background-color: #0077a8;
+  color: white;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.2s, transform 0.05s;
+}
+
+.sidebar-button:hover {
+  background-color: #005f84;
+  transform: translateY(-1px);
+}
+
+.sidebar-button.active {
+  border: 2px solid #003f58;
+}
+
+/* CONTENIDO */
+
+.content-area {
+  flex: 1;
+  padding: 1.5rem 2rem;
+}
+
+.card {
+  background-color: white;
+  border-radius: 6px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+/* HOME */
+
+.home-logo-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem 0 1rem;
+}
+
+.home-logo-text {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0077a8;
+}
+
+.home-title {
+  text-align: center;
+  margin-top: 0;
+}
+
+.home-text {
+  text-align: center;
+  margin: 0.25rem 0;
+}
+
+/* TABLA */
+
+.table-toolbar {
+  margin: 0.5rem 0 1rem;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.data-table th,
+.data-table td {
+  border-bottom: 1px solid #e2e5ea;
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+}
+
+.data-table th {
+  background-color: #f2f4f8;
+  font-weight: 600;
+}
+
+.clickable-row {
+  cursor: pointer;
+}
+
+.clickable-row:hover {
+  background-color: #f7fafc;
+}
+
+/* FORMULARIO */
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.75rem;
+}
+
+.form-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  padding: 0.45rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #cbd2dd;
+  font-size: 0.9rem;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.search-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-end;
+  margin-bottom: 1.25rem;
+}
+
+.primary-button {
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  border: none;
+  background-color: #0077a8;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.primary-button:hover {
+  background-color: #005f84;
+}
+
+.save-button {
+  padding: 0.8rem 2.5rem;
+  background-color: #7fbf3f;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-button:hover {
+  background-color: #6aa532;
+}
+
+/* GRID BLOQUES */
+
+.grid-1 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem 1.5rem;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem 1.5rem;
+}
+
+.block-title {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  padding: 0.4rem 0.6rem;
+  background-color: #0077a8;
+  color: white;
+  border-radius: 4px;
+  font-size: 0.95rem;
+}
+
+.input-text {
+  width: 100%;
+  padding: 0.45rem 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #cbd2dd;
+}
+
+/* VIDEO */
+
+.video-container {
+  margin-top: 1rem;
+}
+
+/* HINT */
+
+.hint-text {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: #555;
+}
